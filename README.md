@@ -9,7 +9,7 @@ Make a link for a public Telegram post, pass a start label to a bot or share a w
 ## Try it offline
 
 1. Extract the ZIP, keep the files together and open `index.html` in a modern browser.
-2. Choose a mode and try the example. Replace the sample with your own public destination.
+2. Try the public post example with `t.me/sample_channel/42`. Check that the result reads `https://t.me/sample_channel/42`. Replace the sample with your own public destination before sharing.
 3. Check the entire generated URL, then copy it or download the PNG. Scan a test print with your phone and verify the destination before distributing it.
 
 | Use case | Enter | Result |
@@ -38,6 +38,8 @@ console.log(shareLink('https://example.org/news', 'Open day', 'spring'));
 ```
 
 Run `node --test links.test.js` before contributing. Use fictional inputs in issues and tests. The example handles are illustrative and their ownership has not been checked.
+
+[Report a formatting problem](https://github.com/autominhlinh/telegram-link-toolkit/issues/new) · [Contribute an example](CONTRIBUTING.md)
 
 ## Related project
 
